@@ -5,6 +5,7 @@ Note|
 NetherSX2|
 Optimal Defaults|
 Vulkan Video Backend|
+Retroid Pocket 4 Pro|
 High Performance Mode|
 15 Minute Playtime|
 
