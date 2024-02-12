@@ -1,0 +1,39 @@
+* All games tested use the following unless noted:
+
+Note|
+:-|
+NetherSX2|
+Optimal Defaults|
+Vulkan Video Backend|
+High Performance Mode|
+15 Minute Playtime|
+
+Item|Note|
+:---:|:---|
+🟩|Playable with little to no issues (Game is enjoyable to play)
+🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
+🟧|Playable with consistent FPS dips &/or graphical errors. Some might not find it an enjoyable experience
+🟥|Not playable or enjoyable experience
+🇺🇸|NTSC-U
+🇪🇺|PAL
+🇯🇵|NTSC-J
+
+Game|Region|Playable|Fixes/Notes
+:---|:----:|:------:|:----------
+ATV Offroad Fury|🇺🇸|🟩|
+Bleach Blade Battlers|🇯🇵|🟧|Use OpenGL to prevent crashing. Constant FPS drops
+Bully|🇺🇸|🟩|
+Burnout 3 - Takedown|🇺🇸|🟩|
+Grand Theft Auto - San Andreas|🇺🇸|🟩|
+Grandia II|🇺🇸|🟩|
+Kuon|🇺🇸|🟩|
+Rsdiata Stories|🇺🇸|🟩|
+Samurai Western|🇺🇸|🟩|
+Simpsons, The - Hit & Run|🇺🇸|🟩|
+Soul Calibur II|🇺🇸|🟩|
+Soul Calibur III|🇺🇸|🟩|Use OpenGL Video Backend
+Spiderman 2|🇺🇸|🟩|
+Tekken - Tag Tournament|🇺🇸|🟩|
+Timesplitters - Future Perfect|🇺🇸|🟩|
+Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
+WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|Use OpenGL Video Backend
