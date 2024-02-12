@@ -22,7 +22,7 @@ Item|Note|
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 ATV Offroad Fury|🇺🇸|🟩|
-Bleach Blade Battlers|🇯🇵|🟧|Use OpenGL to prevent crashing. Constant FPS drops
+Bleach Blade Battlers|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant FPS drops
 Bully|🇺🇸|🟩|
 Burnout 3 - Takedown|🇺🇸|🟩|
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
@@ -38,3 +38,4 @@ Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|Use OpenGL Video Backend
+Zone of the Enders|🇺🇸|🟩|
