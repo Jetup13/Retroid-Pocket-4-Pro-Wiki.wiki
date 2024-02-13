@@ -22,13 +22,16 @@ Item|Note|
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 ATV Offroad Fury|🇺🇸|🟩|
+Battlefield 2 - Modern Combat|🇺🇸|🟥|Use OpenGL to fix graphical issue. Unplayable speeds.
 Bleach Blade Battlers|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant FPS drops
 Bully|🇺🇸|🟩|
 Burnout 3 - Takedown|🇺🇸|🟩|
+Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|Use OpenGL Video Backend
+Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
-Rsdiata Stories|🇺🇸|🟩|
+Radiata Stories|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
 Soul Calibur II|🇺🇸|🟩|
