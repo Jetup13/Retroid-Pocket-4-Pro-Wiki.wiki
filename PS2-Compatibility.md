@@ -33,6 +33,7 @@ Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay i
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
 King of Fighters '94, The - Re-Bout (Special Genteiban)|🇯🇵|🟩|Use Software Video Backend
+King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|Use Software Video Backend
 Kuon|🇺🇸|🟩|
 NBA Street Vol. 2|🇺🇸|🟩|Use OpenGL Video Backend
 Radiata Stories|🇺🇸|🟩|
