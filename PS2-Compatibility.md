@@ -36,11 +36,12 @@ King of Fighters '94, The - Re-Bout (Special Genteiban)|🇯🇵|🟩|Use Softwa
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|Use Software Video Backend
 Kuon|🇺🇸|🟩|
 NBA Street Vol. 2|🇺🇸|🟩|Use OpenGL Video Backend
+[Need for Speed - Underground](https://youtu.be/s9SJ_ErxLT4)|🇺🇸|🟩|
 Radiata Stories|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
-Soul Calibur II|🇺🇸|🟩|
-Soul Calibur III|🇺🇸|🟩|Use OpenGL Video Backend
+Soulcalibur II|🇺🇸|🟩|
+[Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
 Spiderman 2|🇺🇸|🟩|
 Suikoden III|🇺🇸|🟩|
 Tekken - Tag Tournament|🇺🇸|🟩|
