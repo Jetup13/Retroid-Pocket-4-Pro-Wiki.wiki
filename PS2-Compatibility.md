@@ -45,6 +45,7 @@ Simpsons, The - Hit & Run|🇺🇸|🟩|
 Soulcalibur II|🇺🇸|🟩|
 [Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
 Spiderman 2|🇺🇸|🟩|
+SSX Tricky|🇺🇸|🟩|OpenGL Video Backend & Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Suikoden III|🇺🇸|🟩|
 Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
