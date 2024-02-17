@@ -33,6 +33,7 @@ Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay i
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
 Gran Turismo 4|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic). [Note](https://github.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Wiki/PS2/Gran%20Turismo%204%20(USA).md)
+Inuyasha - Feudal Combat|🇺🇸|🟩| 
 King of Fighters '94, The - Re-Bout (Special Genteiban)|🇯🇵|🟩|Use Software Video Backend
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|Use Software Video Backend
 Kuon|🇺🇸|🟩|
@@ -40,7 +41,9 @@ Metal Gear Solid 2 - Substance|🇺🇸|🟦|Advanced Settings > Disable Skip Pr
 NBA Street Vol. 2|🇺🇸|🟩|Use OpenGL Video Backend
 [Need for Speed - Underground](https://youtu.be/s9SJ_ErxLT4)|🇺🇸|🟩|
 Radiata Stories|🇺🇸|🟩|
+Ratchet & Clank|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
+Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
 Simpsons, The - Hit & Run|🇺🇸|🟩|
 Soulcalibur II|🇺🇸|🟩|
 [Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
