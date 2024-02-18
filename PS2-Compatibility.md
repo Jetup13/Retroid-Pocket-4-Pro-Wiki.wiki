@@ -22,6 +22,7 @@ Item|Note|
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 Ace Combat Zero - The Belkan War|🇺🇸|🟩|Hardware Download Mode > Unsynchronized (Non-Deterministic)
+Ar tonelico - Melody of Elemia|🇺🇸|🟩|
 ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟥|Use OpenGL to fix graphical issue. Unplayable speeds.
 Black|🇺🇸|🟩|
@@ -33,6 +34,7 @@ Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|Use OpenGL Video Backend
 Dragon Quest VIII - Journey of the Cursed King|🇺🇸|🟩|
+Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
@@ -50,6 +52,8 @@ Need for Speed - Underground 2|🇺🇸|🟩|
 Project Zero|🇪🇺|🟩|
 Radiata Stories|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|
+R - Racing Evolution|🇺🇸|🟩|
+Rumble Roses|🇺🇸|🟩|
 Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
 Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
