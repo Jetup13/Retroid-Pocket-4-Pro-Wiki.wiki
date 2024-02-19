@@ -61,7 +61,7 @@ Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
 Silent Hill 2|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
 Sonic Herpes|🇺🇸|🟩|
-Soulcalibur II|🇺🇸|🟩|
+Soulcalibur II|🇺🇸|🟩|Use OpenGL Video Backend
 [Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
 Spiderman 2|🇺🇸|🟩|
 SSX Tricky|🇺🇸|🟩|OpenGL Video Backend & Hardware Download Mode > Unsynchronized (Non-Deterministic)
