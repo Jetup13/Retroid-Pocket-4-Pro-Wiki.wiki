@@ -43,6 +43,7 @@ Ico|🇪🇺|🟩|
 Inuyasha - Feudal Combat|🇺🇸|🟩| 
 King of Fighters '94, The - Re-Bout (Special Genteiban)|🇯🇵|🟩|Use Software Video Backend
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|Use Software Video Backend
+King of Fighters XI, The|🇺🇸|🟩|Use Software Video Backend
 Kuon|🇺🇸|🟩|
 Medal of Honor - Frontline|🇺🇸|🟦|System Settings > EE Cycle Rate > 180%
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|Advanced Settings > Disable Skip Presenting Duplicate Frames. [Note](https://github.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Wiki/PS2/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
