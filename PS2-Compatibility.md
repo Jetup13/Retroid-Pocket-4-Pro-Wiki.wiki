@@ -51,9 +51,10 @@ NBA Street Vol. 2|🇺🇸|🟩|Use OpenGL Video Backend
 [Need for Speed - Underground](https://youtu.be/s9SJ_ErxLT4)|🇺🇸|🟩|
 Need for Speed - Underground 2|🇺🇸|🟩|
 Project Zero|🇪🇺|🟩|
+R - Racing Evolution|🇺🇸|🟩|
 Radiata Stories|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|
-R - Racing Evolution|🇺🇸|🟩|
+Rogue Galaxy|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Rumble Roses|🇺🇸|🟩|
 Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
