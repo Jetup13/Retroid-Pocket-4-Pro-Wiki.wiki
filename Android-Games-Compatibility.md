@@ -15,7 +15,7 @@ Item|Note|
 Item|Note|
 :---:|:---|
 🟩|Full controller support with menu navigation
-🟧|Partial controller support (no menu navigation, requires heavy touch usage)
+🟧|Partial controller support (no menu navigation, requires heavy/partial touch usage)
 🟥|Touch only
 
 # Games
@@ -24,6 +24,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|Back Button > No will fix black screen on launch
 [FINAL FANTASY VIII Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|🟩|
+[FINAL FANTASY IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟧|Slow FMV's
 [Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|
