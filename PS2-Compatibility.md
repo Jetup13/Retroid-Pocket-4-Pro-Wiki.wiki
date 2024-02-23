@@ -1,4 +1,4 @@
-* All games tested use the following unless noted:
+* All games tested using the following unless noted:
 
 Note|
 :-|
