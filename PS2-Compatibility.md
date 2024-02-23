@@ -59,6 +59,7 @@ Rumble Roses|🇺🇸|🟩|
 Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
 Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
+Shin Megami Tensei - Persona 3 FES|🇺🇸|🟩|
 Silent Hill 2|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
 Sonic Herpes|🇺🇸|🟩|
