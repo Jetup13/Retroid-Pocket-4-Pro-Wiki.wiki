@@ -719,8 +719,8 @@ You can also have your content in different folders. This is useful for front-en
 4. Now you can simply write your m3u file exactly as such:
 
 ```
-./../psxmultidisc/Metal Gear Solid (USA) (Disc 1) (Rev 1).chd
-./../psxmultidisc/Metal Gear Solid (USA) (Disc 2) (Rev 1).chd
+../psxmultidisc/Metal Gear Solid (USA) (Disc 1) (Rev 1).chd
+../psxmultidisc/Metal Gear Solid (USA) (Disc 2) (Rev 1).chd
 ```
 
 5. Save and place the file in our example folder `/roms/psx/`
