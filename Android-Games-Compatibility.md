@@ -22,6 +22,7 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
+[Call of Duty - Mobile](https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter)|🟩|🟧|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [FINAL FANTASY VIII Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|🟩|
 [FINAL FANTASY IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|Slow FMV's
@@ -30,3 +31,4 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Madden NFL 24 Mobile Football](https://play.google.com/store/apps/details?id=com.ea.gp.maddennfl21mobile)|🟩|🟩|
 [Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|
+[Rally One - Race to glory](https://play.google.com/store/apps/details?id=com.vodigitalarts.rally1)|🟩|🟧|
