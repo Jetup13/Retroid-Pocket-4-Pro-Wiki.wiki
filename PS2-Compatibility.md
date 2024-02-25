@@ -28,6 +28,7 @@ Battlefield 2 - Modern Combat|🇺🇸|🟥|Use OpenGL to fix graphical issue. U
 Black|🇺🇸|🟩|
 Bleach - Blade Battlers|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant FPS drops
 Bleach - Blade Battlers 2|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant FPS drops
+Blood Will Tell - Tezuka Osamu's Dororo|🇺🇸|🟩|
 Bully|🇺🇸|🟩|
 Burnout 3 - Takedown|🇺🇸|🟩|
 Devil May Cry|🇺🇸|🟩|
