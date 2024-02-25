@@ -9,6 +9,8 @@ Retroid Pocket 4 Pro|
 High Performance Mode|
 15 Minute Playtime|
 
+# Glossary
+
 Item|Note|
 :---:|:---|
 🟩|Playable with little to no issues (Game is enjoyable to play)
@@ -18,6 +20,8 @@ Item|Note|
 🇺🇸|NTSC-U
 🇪🇺|PAL
 🇯🇵|NTSC-J
+
+# Game List
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
