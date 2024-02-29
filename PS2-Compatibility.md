@@ -77,5 +77,6 @@ Suikoden III|🇺🇸|🟩|
 Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
+Tokyo Xtreme Racer 3|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|Use OpenGL Video Backend
 Zone of the Enders|🇺🇸|🟩|
