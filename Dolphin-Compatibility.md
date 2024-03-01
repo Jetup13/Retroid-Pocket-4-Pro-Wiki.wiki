@@ -25,9 +25,13 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
-
+Bleach GC - Tasogare ni Mamieru Shinigami|🇯🇵|🟩|
+R - Racing Evolution|🇺🇸|🟩|
+WWE Wrestlemania XIX|🇺🇸|🟩|
 
 # Wii
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Inazuma Eleven Strikers|🇪🇺|🟩|
+Sengoku Basara - Samurai Heroes|🇺🇸|🟩|
