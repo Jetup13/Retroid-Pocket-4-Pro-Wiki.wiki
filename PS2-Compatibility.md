@@ -53,6 +53,8 @@ Kuon|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|System Settings > EE Cycle Rate > 130%
 Medal of Honor - Frontline|🇺🇸|🟦|System Settings > EE Cycle Rate > 180%
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|Advanced Settings > Disable Skip Presenting Duplicate Frames. [Note](https://github.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Wiki/PS2/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
+Motion Gravure Series - Kitagawa Tomomi|🇯🇵|🟩|
+Naruto - Ultimate Ninja|🇺🇸|🟩|
 NBA Street Vol. 2|🇺🇸|🟩|Use OpenGL Video Backend
 [Need for Speed - Underground](https://youtu.be/s9SJ_ErxLT4)|🇺🇸|🟩|
 Need for Speed - Underground 2|🇺🇸|🟩|
@@ -69,6 +71,7 @@ Shin Megami Tensei - Persona 3 FES|🇺🇸|🟩|
 Silent Hill 2|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
 Sonic Herpes|🇺🇸|🟩|
+Soul Eater - Battle Resonance|🇯🇵|🟩|
 Soulcalibur II|🇺🇸|🟩|Use OpenGL Video Backend
 [Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
 Spiderman 2|🇺🇸|🟩|
