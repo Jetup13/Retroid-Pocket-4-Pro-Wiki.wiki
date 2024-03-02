@@ -37,6 +37,7 @@ Bully|🇺🇸|🟩|
 Burnout 3 - Takedown|🇺🇸|🟩|
 Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
+Disney-Pixar Cars - Mater-National Championship|🇺🇸|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|Use OpenGL Video Backend
 Dragon Quest VIII - Journey of the Cursed King|🇺🇸|🟩|
 Final Fantasy X - International|🇺🇸|🟩|
