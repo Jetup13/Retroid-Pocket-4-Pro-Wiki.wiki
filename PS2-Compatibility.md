@@ -82,5 +82,6 @@ Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
 Tokyo Xtreme Racer 3|🇺🇸|🟩|
+Transformers|🇺🇸|🟥|Use OpenGL Video Backend. Unplayable speeds
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|Use OpenGL Video Backend
 Zone of the Enders|🇺🇸|🟩|
