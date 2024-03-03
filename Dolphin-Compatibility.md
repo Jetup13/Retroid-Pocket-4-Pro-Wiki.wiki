@@ -25,7 +25,9 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Bloody Roar - Primal Fury|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
 Bleach GC - Tasogare ni Mamieru Shinigami|🇯🇵|🟩|
+Eternal Darkness - Sanity's Requiem|🇺🇸|🟩|
 R - Racing Evolution|🇺🇸|🟩|
 WWE Wrestlemania XIX|🇺🇸|🟩|
 
@@ -33,5 +35,9 @@ WWE Wrestlemania XIX|🇺🇸|🟩|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Arc Rise Fantasia|🇺🇸|🟩|Graphics Settings > Video Backend > OpenGL
+Bleach - Versus Crusade|🇯🇵|🟩|
 Inazuma Eleven Strikers|🇪🇺|🟩|
 Sengoku Basara - Samurai Heroes|🇺🇸|🟩|
+Sonic Riders - Zero Gravity|🇺🇸|🟩|
+Tatsunoko vs. Capcom - Ultimate All-Stars|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
