@@ -194,3 +194,115 @@ Apk|[Download](https://github.com/XProger/OpenLara/releases)
 * There's also a readme in the download on how to obtain your legal copies.
 
 </details>
+
+## The Legend of Zelda: A Link to the Past (zelda3)
+
+Requirements|Notes
+:-----------|:----
+zelda3-android|[Download](https://github.com/Waterdish/zelda3-android)
+Legend of Zelda, The - A Link to the Past (USA)|608C22B8FF930C62DC2DE54BCD6EBA72
+
+<details>
+<summary>zelda3-android Install Steps</summary>
+
+* Android Only steps [here](https://github.com/Waterdish/zelda3-android#instructions-for-creating-zelda3_assetsdat-on-android)
+
+* PC Steps:
+
+1. Download the [Zelda-3-Launcher](https://github.com/RadzPrower/Zelda-3-Launcher) & extract the files. 
+2. Place your `Legend of Zelda, The - A Link to the Past (USA).sfc` rom named `zelda3.sfc` into the Zelda 3 Launcher folder
+3. Launch `Zelda 3 Launcher.exe`, press the download button, and wait for the process to finish
+4. Copy the extracted `zelda3_assets.dat` file from the zelda3 folder
+5. Download, install, & launch the [apk](https://github.com/Waterdish/zelda3-android) once
+6. Place the copied `zelda3_assets.dat` file inside the `Android\data\com.dishii.zelda3\files\` folder
+7. Launch app and enjoy!
+
+
+</details>
+
+## The Legend of Zelda - Ocarina of Time (Ship of Harkinian)
+
+Requirements|Notes
+:-----------|:----
+Ship of Harkinian Android|[Download](https://github.com/Waterdish/Shipwright-Android#ship-of-harkinian-android-port)
+Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64|D714580DD74C2C033F5E1B6DC0AEAC77
+
+<details>
+<summary>Ship of Harkinian Install Steps</summary>
+
+* Download the apk
+* Install the apk & launch it once so it will create the necessary folders
+* Download the PC Nightly build of [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright#playtesting) & extract the folder
+* Place your Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64 inside the extracted folder
+* Run `soh.exe` and follow the instructions to extract assets
+* After assets are fully extracted copy the `oot.otr` & `soh.otr` files
+* Place the files in the `Android/data/com.dishii.soh/files/` folder
+* Launch and enjoy game!
+
+</details>
+
+## VA-11 Hall-A
+
+Requirements|Notes
+:-----------|:----
+VA-11 Hall-A - Cyberpunk Bartender Action|[Steam](https://store.steampowered.com/app/447530/VA11_HallA_Cyberpunk_Bartender_Action/)
+GameMaker ports|[Download](https://drive.google.com/drive/folders/1YM3VtTuzeWWge9Tk8GPPjWn2IRBSowgn)
+7zip|[Download](https://www.7-zip.org/download.html)
+ApkTool GUI|[Download](https://github.com/AndnixSH/APKToolGUI/releases)
+
+<details>
+<summary>VA-11 Hall-A Install Steps</summary>
+
+* Download the VA-11 Hall-A folder & extract it
+* Open the apk with 7zip (Right-Click > 7zip > Open Archive) and navigate inside the `assets/` folder
+* Browse your VA-11 Hall-A PC install folder and copy the `answer/`, `scripts`, & `sounds/` folders to the inside of the apks `assets/` folder
+* Rename the `data.win` to `game.droid` and copy it to the apks `assets/` folder
+* Now open ApkTool GUI
+* Under APK File to sign select `...` > find the apk on you PC > then press `Sign`
+* Install apk and enjoy!
+
+</details>
+
+
+# Libretro (RetroArch) Ports
+
+## OutRun (Cannonball)
+
+Requirements|Notes
+:-----------|:----
+OutRun|OutRun Revision B ROM Files
+Cannonball Core|RetroArch > Online Update > Core Downloader > Cannonball
+Content|RetroArch > Online Updater > Content Downloader > Cannonball > Cannonball.zip
+
+<details>
+<summary>Outrun Install Steps</summary>
+
+* First download the core and required content files
+* RetroArch Main Menu > Online Updater > Core Downloader > CannonBall (Outrun)
+* RetroArch Main Menu > Online Updater > Content Downloader > CannonBall > CannonBall.zip
+* Copy the required OutRun Revision B ROM files to your RetroArch downloads folder 
+* `RetroArch\downloads\CannonBall\` of your internal storage
+* This folder will also include a text file of which OutRun files are needed
+* Load `CannonBall\CannonBall.game` from `Downloads` through Load Content on RetroArch
+
+</details>
+
+## Quake II (vitaQuake 2)
+
+Requirements|Notes
+:-----------|:----
+Quake II|[Steam](https://store.steampowered.com/app/2320/Quake_II/), [GOG](https://www.gog.com/en/game/quake_ii_quad_damage)
+vitaQuake 2 Core|RetroArch > Online Update > Core Downloader > Quake II (vitaQuake 2)
+vitaQuake 2 Rogue core|RetroArch > Online Update > Core Downloader > Quake II - Ground Zero (vitaQuake 2)
+vitaQuake 2 Xatrix core|RetroArch > Online Update > Core Downloader > Quake II - The Reckoning (vitaQuake 2)
+viraQuake 2 Zaero core|RetroArch > Online Update > Core Downloader > Quake II - Zaero (vitaQuake 2)
+
+<details>
+<summary>Quake II Install Steps</summary>
+
+* Copy your `baseq2\` folder from your Quake 2 install anywhere on your device
+* Optional: music will need to be in the `baseq2\music\` folder as *.ogg files
+* Load `pak1.pak` through Load Content on RetroArch
+* For DLC, use the Rogue/Xatrix/Zaero cores. Place each of those folders in the same directory as `baseq2\`
+
+</details>
