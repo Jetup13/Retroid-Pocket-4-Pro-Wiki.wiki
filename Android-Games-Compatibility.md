@@ -24,6 +24,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [Call of Duty - Mobile](https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter)|🟩|🟧|L2/R2 Mode > Analog
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
+[Diablo - Immortal](https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal)|🟩|🟩|
 [FINAL FANTASY VIII Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|🟩|
 [FINAL FANTASY IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|Slow FMV's
 [Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
