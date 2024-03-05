@@ -26,6 +26,7 @@ Item|Note|
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 Ace Combat Zero - The Belkan War|🇺🇸|🟩|Hardware Download Mode > Unsynchronized (Non-Deterministic)
+Alone in the Dark|🇺🇸|🟩|System Settings > EE Cycle Rate > 130%
 Ar tonelico - Melody of Elemia|🇺🇸|🟩|
 ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟥|Use OpenGL to fix graphical issue. Unplayable speeds.
