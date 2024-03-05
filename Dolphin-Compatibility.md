@@ -29,7 +29,9 @@ Bloody Roar - Primal Fury|🇺🇸|🟩|Graphics Settings > Shader Compilation M
 Bleach GC - Tasogare ni Mamieru Shinigami|🇯🇵|🟩|
 Eternal Darkness - Sanity's Requiem|🇺🇸|🟩|
 R - Racing Evolution|🇺🇸|🟩|
+SoulCalibur II|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
 WWE Wrestlemania XIX|🇺🇸|🟩|
+WWE Day of Reckoning 2|🇺🇸|🟩|
 
 # Wii
 
