@@ -69,6 +69,7 @@ Rogue Galaxy|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Determin
 Rumble Roses|🇺🇸|🟩|
 Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
+Scarface - The World is Yours|🇺🇸|🟩|Use OpenGL Video Backend & keep resolution at 1x 
 Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
 Shin Megami Tensei - Persona 3 FES|🇺🇸|🟩|
 Silent Hill 2|🇺🇸|🟩|
