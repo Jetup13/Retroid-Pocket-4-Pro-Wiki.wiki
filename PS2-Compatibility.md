@@ -2,7 +2,7 @@
 
 Note|
 :-|
-NetherSX2|
+[NetherSX2](https://github.com/Trixarian/NetherSX2-patch)|
 Optimal Defaults|
 Vulkan Video Backend|
 Retroid Pocket 4 Pro|
