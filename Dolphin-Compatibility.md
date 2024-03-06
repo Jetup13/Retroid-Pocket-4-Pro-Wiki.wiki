@@ -29,7 +29,9 @@ Bloody Roar - Primal Fury|🇺🇸|🟩|Graphics Settings > Shader Compilation M
 Bleach GC - Tasogare ni Mamieru Shinigami|🇯🇵|🟩|
 Eternal Darkness - Sanity's Requiem|🇺🇸|🟩|
 R - Racing Evolution|🇺🇸|🟩|
+Skies of Arcadia Legends|🇺🇸|🟩|
 SoulCalibur II|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
+Super Robot Taisen GC|🇯🇵|🟩|
 WWE Wrestlemania XIX|🇺🇸|🟩|
 WWE Day of Reckoning 2|🇺🇸|🟩|
 
@@ -40,6 +42,7 @@ Game|Region|Playable|Fixes/Notes
 Arc Rise Fantasia|🇺🇸|🟩|Graphics Settings > Video Backend > OpenGL
 Bleach - Versus Crusade|🇯🇵|🟩|
 Inazuma Eleven Strikers|🇪🇺|🟩|
+Mario Kart Wii|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
 Sengoku Basara - Samurai Heroes|🇺🇸|🟩|
 Sonic Riders - Zero Gravity|🇺🇸|🟩|
 Tatsunoko vs. Capcom - Ultimate All-Stars|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
