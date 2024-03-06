@@ -45,6 +45,7 @@ Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
+Grandia III|🇺🇸|🟩|
 Gran Turismo 4|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic). [Note](https://github.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Wiki/PS2/Gran%20Turismo%204%20(USA).md)
 Ico|🇪🇺|🟩|
 Inuyasha - Feudal Combat|🇺🇸|🟩| 
