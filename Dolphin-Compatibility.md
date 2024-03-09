@@ -40,6 +40,7 @@ WWE Day of Reckoning 2|🇺🇸|🟩|
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 Arc Rise Fantasia|🇺🇸|🟩|Graphics Settings > Video Backend > OpenGL
+Bleach - Shattered Blade|🇺🇸|🟩|
 Bleach - Versus Crusade|🇯🇵|🟩|
 Inazuma Eleven Strikers|🇪🇺|🟩|
 Mario Kart Wii|🇺🇸|🟩|Graphics Settings > Shader Compilation Mode > Hybrid Ubershaders
