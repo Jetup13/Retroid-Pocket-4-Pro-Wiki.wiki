@@ -53,6 +53,7 @@ Ico|🇪🇺|🟩|
 Inuyasha - Feudal Combat|🇺🇸|🟩| 
 King of Fighters '94, The - Re-Bout (Special Genteiban)|🇯🇵|🟩|Use Software Video Backend
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|Use Software Video Backend
+King of Fighters 2006, The|🇺🇸|🟩|
 King of Fighters XI, The|🇺🇸|🟩|Use Software Video Backend
 Kuon|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|System Settings > EE Cycle Rate > 130%
@@ -90,5 +91,7 @@ Timesplitters - Future Perfect|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
 Tokyo Xtreme Racer 3|🇺🇸|🟩|
 Transformers|🇺🇸|🟥|Use OpenGL Video Backend. Unplayable speeds
+Warriors, The|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|Use OpenGL Video Backend
+X-Men Legends|🇺🇸|🟥|Crashes shortly past Mystiques appearance 
 Zone of the Enders|🇺🇸|🟩|
