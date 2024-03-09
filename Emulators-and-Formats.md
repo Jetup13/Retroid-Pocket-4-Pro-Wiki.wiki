@@ -370,7 +370,7 @@ Optional BIOS| gbc_bios.bin, sgb_bios.bin
 ## Nintendo Gamecube
 Category|Information
 :-------|:----------
-Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR
+Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR, Dolphin MMJR2, Dolphin MMJR3
 Format|.iso, .gcz, .rvz, .nkit|
 
 ## Nintendo Pokemon Mini
@@ -396,7 +396,7 @@ Format|.vb, .vboy, .zip, .7z|
 ## Nintendo Wii
 Category|Information
 :-------|:----------
-Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR
+Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR, Dolphin MMJR2, Dolphin MMJR3
 Format|.iso, .rvz, .nkit|
 
 ## Oberon RISC Emulator
@@ -423,7 +423,7 @@ Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
 ## Pico-8
 Category|Information
 :-------|:----------
-Libretro Cores|  Retro8 
+Libretro Cores|  Retro8, Fake-08
 Standalone Emulators| P8 Player
 Format|.png, .p8
 
@@ -598,7 +598,7 @@ Format|.ngp, .ngc, .zip, .7z|
 ## Sony PlayStation
 Category|Information
 :-------|:----------
-Libretro Cores| DuckStation, PCSX-ReArmed, SwanStation 
+Libretro Cores| Beetle PSX HW, Beetle PSX, PCSX-ReArmed, SwanStation 
 Standalone Emulators| Avocado, DuckStation,  ePSXe, FPse, XEBRA
 Format|.chd, .pbp, .bin/.cue, .m3u
 Required BIOS| scph5500.bin, scph5501.bin, scph5502.bin, psxonpsp660.bin
@@ -606,7 +606,7 @@ Required BIOS| scph5500.bin, scph5501.bin, scph5502.bin, psxonpsp660.bin
 ## Sony PlayStation 2
 Category|Information
 :-------|:----------
-Standalone Emulators| AetherSX2
+Standalone Emulators| AetherSX2, NetherSX2
 Format|.iso, .chd, .bin/cue
 Required BIOS| Any 4MB PS2 bios in .bin format
 
