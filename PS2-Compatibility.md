@@ -25,10 +25,12 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Ace Combat 04 - Shattered Skies|🇺🇸|🟦|More than playable but has a black plane
 Ace Combat Zero - The Belkan War|🇺🇸|🟩|Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Alone in the Dark|🇺🇸|🟩|System Settings > EE Cycle Rate > 130%
 Ar tonelico - Melody of Elemia|🇺🇸|🟩|
 ATV Offroad Fury|🇺🇸|🟩|
+ATV Offroad Fury 2|🇺🇸|🟥|
 Battlefield 2 - Modern Combat|🇺🇸|🟥|Use OpenGL to fix graphical issue. Unplayable speeds.
 Black|🇺🇸|🟩|
 Bleach - Blade Battlers|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant FPS drops
@@ -71,16 +73,18 @@ Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
 Scarface - The World is Yours|🇺🇸|🟩|Use OpenGL Video Backend & keep resolution at 1x 
 Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
+Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. The Soulless Army|🇺🇸|🟩|
 Shin Megami Tensei - Persona 3 FES|🇺🇸|🟩|
 Silent Hill 2|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
-Sonic Herpes|🇺🇸|🟩|
+Sonic Heroes|🇺🇸|🟩|
 Soul Eater - Battle Resonance|🇯🇵|🟩|
 Soulcalibur II|🇺🇸|🟩|Use OpenGL Video Backend
 [Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
 Spiderman 2|🇺🇸|🟩|
 SSX Tricky|🇺🇸|🟩|OpenGL Video Backend & Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Suikoden III|🇺🇸|🟩|
+Taiko no Tatsujin - Waku Waku Anime Matsuri|🇺🇸|🟩|
 Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
