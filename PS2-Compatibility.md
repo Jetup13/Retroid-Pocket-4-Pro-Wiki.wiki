@@ -43,6 +43,7 @@ Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Disney-Pixar Cars - Mater-National Championship|🇺🇸|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|Use OpenGL Video Backend
 Dragon Quest VIII - Journey of the Cursed King|🇺🇸|🟩|
+FIFA Street|🇺🇸|🟩|Use OpenGL Video Backend
 Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
