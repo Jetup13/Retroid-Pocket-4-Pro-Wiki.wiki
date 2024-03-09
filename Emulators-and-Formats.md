@@ -8,7 +8,6 @@ This is just simply a list of systems, emulators available, rom formats, and bio
 * Some BIOS are optional 
 * Some BIOS for RetroArch need to be in folders
 * RetroArch BIOS need to be place in the `RetroArch\system` folder
-* Anything `highlighted` in the `Format` field is supported by the Retroid Launcher
 
 ## 3DO Interactive Multiplayer
 Category|Information
@@ -28,7 +27,7 @@ Format|.cpc, .dsk, .zip, .7z|
 Category|Information
 :-------|:----------
 Libretro Cores| Final Burn Neo, Final Burn Alpha, Flycast, MAME-current, MAME 2000, MAME 2003 Midway, MAME 2003, MAME 2010
-Format|`.zip`
+Format|.zip, .7z
 BIOS Folder Name (Final Burn)|`RetroArch\system\fbneo\`, `RetroArch\system\fbneo\cheats\`, `RetroArch\system\fbneo\samples\`
 BIOS Folder Name (MAME)|`RetroArch\system\mame2003-plus\samples\`
 Required BIOS|bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fdsbios.zip, isgsm.zip, midssio.zip, msx.zip, namcoc69.zip, namcoc70.zip, namcoc75.zip, neocdz.zip, neogeo.zip, ngp.zip, nmk004.zip, pgm.zip, skns.zip, spec128.zip, spec128k.zip, spec48k.zip, spectrum.zip, ym2608.zip
@@ -69,7 +68,7 @@ Format|.j64, .jag, .rom, .abs, .cof, .bin, .prg|
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle Lynx, Handy
-Format|.7z, `.lnx`, `.zip`
+Format|.7z, .lnx, .zip
 Required BIOS| lynxboot.img
 
 ## Atari ST/STE/TT/Falcon
@@ -83,13 +82,13 @@ Required BIOS| tos.img
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle Cygne
-Format|`.ws`, .pc2, `.zip`, .7z|
+Format|.ws, .pc2, .zip, .7z|
 
 ## Bandai WonderSwan Color
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle Cygne
-Format|`.ws2`, .pc2, `.zip`, .7z|
+Format|.ws2, .pc2, .zip, .7z|
 
 ## Chai Love
 Category|Information
@@ -279,7 +278,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle PCE Fast, Beetle SuperGrafx, PceEmu
-Format|`.pce`, .chd, `.zip`, .7z|
+Format|.pce, .chd, .zip, .7z|
 
 ## NEC PC Engine CD
 Category|Information
@@ -315,21 +314,21 @@ Required BIOS| pcfx.rom
 Category|Information
 :-------|:----------
 |Standalone Emulators| Citra, Citra Enhanced, Citra MMJ
-Format|`.3ds`, .3dsx|
+Format|.3ds, .3dsx|
 
 ## Nintendo 64
 Category|Information
 :-------|:----------
 Libretro Cores| Mupen64Plus-Next GLES3, ParaLLEI 
 Standalone Emulators| M64Plus FZ
-Format|`.z64`, `.n64`, .v64, .zip|
+Format|.z64, .n64, .v64, .zip|
 
 ## Nintendo DS
 Category|Information
 :-------|:----------
-Libretro Cores| DeSmuME, DeSmuME 2015, melonDS 
+Libretro Cores| DeSmuME, DeSmuME 2015, melonDS, melondDS DS
 Standalone Emulators| Drastic, DeeS, melonDS, noods
-Format|`.nds`, .zip
+Format|.nds, .zip
 Required BIOS|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
 
 ## Nintendo DSi
@@ -344,35 +343,35 @@ Required BIOS|bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_b
 Category|Information
 :-------|:----------
 Libretro Cores| FCEUmm, Messen, Nestopia UE, QuickNES
-Format|`.nes`, `.zip`, .7z|
+Format|.nes, .zip, .7z|
 
 ## Nintendo GameBoy Advance
 Category|Information
 :-------|:----------
 Libretro Cores| gpSP, mGBA, VBA Next, VBA-M 
 Standalone Emulators| Pizza Boy GBA, MyBoy!
-Format|`.gba`, `.zip`, .7z
+Format|.gba, .zip, .7z
 Optional BIOS| gba_bios.bin
 
 ## Nintendo GameBoy
 Category|Information
 :-------|:----------
 Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
-Format|`.gb`, .gbc, .dmg, `.zip`, .7z
+Format|.gb, .gbc, .dmg, .zip, .7z
 Optional BIOS| gb_bios.bin, sgb_bios.bin
 
 ## Nintendo GameBoy Color
 Category|Information
 :-------|:----------
 Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
-Format|`.gbc`, .gb, .dmg, `.zip`, .7z
+Format|.gbc, .gb, .dmg, .zip, .7z
 Optional BIOS| gbc_bios.bin, sgb_bios.bin
 
 ## Nintendo Gamecube
 Category|Information
 :-------|:----------
 Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR
-Format|`.iso`, `.gcz`, .rvz, .nkit|
+Format|.iso, .gcz, .rvz, .nkit|
 
 ## Nintendo Pokemon Mini
 Category|Information
@@ -386,19 +385,19 @@ Category|Information
 :-------|:----------
 Libretro Cores| Beetle Supafraust, bsnes, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
 Standalone Emulators| Snes9x EX+, SuperRetro16, SNESDroid, MultiSneS16, EmuSNES XL
-Format|`.smc`, .sfc, `.zip`, .7z|
+Format|.smc, .sfc, .zip, .7z|
 
 ## Nintendo Virtual Boy
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle VB
-Format|.vb, .vboy, `.zip`, .7z|
+Format|.vb, .vboy, .zip, .7z|
 
 ## Nintendo Wii
 Category|Information
 :-------|:----------
 Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR
-Format|`.iso`, .rvz, .nkit|
+Format|.iso, .rvz, .nkit|
 
 ## Oberon RISC Emulator
 Category|Information
@@ -461,13 +460,13 @@ Format|.zip, .scummvm|
 Category|Information
 :-------|:----------
 Libretro Cores| PicoDrive
-Format|`.32x`, .7z, .bin, .md, .smd, `.zip`|
+Format|.32x, .7z, .bin, .md, .smd, .zip|
 
 ## Sega CD/Mega CD
 Category|Information
 :-------|:----------
 Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
-Format|`.chd`, .bin/cue
+Format|.chd, .bin/cue
 Required BIOS| bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
 
 ## Sega Dreamcast
@@ -475,7 +474,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| Flycast 
 Standalone Emulators| Flycast, Redream, Reicast
-Format|`.chd`, .bin/.cue, .bin/.gdi, .bin/cdi
+Format|.chd, .bin/.cue, .bin/.gdi, .bin/cdi
 BIOS Folder Name (Flycast-lr)|`RetroArch\system\dc\`
 Required BIOS|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
 
@@ -483,21 +482,21 @@ Required BIOS|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
 Category|Information
 :-------|:----------
 Libretro Cores| Gearsystem, Genesis Plus GX
-Format|`.gg`, .bin, `.zip`, .7z
+Format|.gg, .bin, .zip, .7z
 Optional BIOS| bios.gg
 
 ## Sega Genesis/MegaDrive
 Category|Information
 :-------|:----------
 Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
-Format|`.md`, .68k, .mdx, .sgd, .smd, .gen, .bin, `.zip`, .7z
+Format|.md, .68k, .mdx, .sgd, .smd, .gen, .bin, .zip, .7z
 Optional BIOS| bios_MD.bin
 
 ## Sega Master System
 Category|Information
 :-------|:----------
 Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
-Format|.7z, .bin, `.sms`, `.zip`
+Format|.7z, .bin, .sms, .zip
 Optional BIOS| bios_E.sms, bios_U.sms, bios_J.sms
 
 ## Sega Naomi
@@ -523,7 +522,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| Beetle Saturn, YabSanshiro, Yabause 
 Standalone Emulators| YabaSanshiro
-Format|`.chd`, .iso, .bin/.cue
+Format|.chd, .iso, .bin/.cue
 Required BIOS|_**Required for Beetle-Saturn:**_ sega_101.bin, mpr-17933.bin, mpr-18811-mx.ic1, mpr-19367-mx.ic1 _**Optional:**_ saturn_bios.bin
 
 ## Sega SG-1000
@@ -571,8 +570,8 @@ Format|.sna, .szx, .z80, .tap, .tzx, .gz, .udi, .mgt, .img, .trd, .scl, .dsk|
 ## SNK Neo Geo CD
 Category|Information
 :-------|:----------
-Libretro Cores| Final Burn Neo, NeoCD
-Format|.cue, .chd
+Libretro Cores| Final Burn Neo, NeoCD, Geolith
+Format|.bin/.cue, .chd
 BIOS Folder Name (Final Burn Neo)|`RetroArch\system\fbneo\`
 BIOS Folder Name (NeoCD-lr)|`RetroArch\system\neocd\`
 Required BIOS| neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom, neocd.bin, ng-lo.rom, 000-lo.lo, uni-bioscd.rom, neocd.zip
@@ -601,7 +600,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| DuckStation, PCSX-ReArmed, SwanStation 
 Standalone Emulators| Avocado, DuckStation,  ePSXe, FPse, XEBRA
-Format|`.chd`, `.pbp`, .bin/.cue, .m3u
+Format|.chd, .pbp, .bin/.cue, .m3u
 Required BIOS| scph5500.bin, scph5501.bin, scph5502.bin, psxonpsp660.bin
 
 ## Sony PlayStation 2
@@ -616,7 +615,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| PPSSPP 
 Standalone Emulators| PPSSPP, PPSSPP-Gold
-Format|`.iso`, .cso, .pbp, .chd|
+Format|.iso, .cso, .pbp, .chd|
 
 ## Thomson MO/TO
 Category|Information
