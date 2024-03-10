@@ -803,3 +803,11 @@ EarthBound (USA)-*.pcm |Music file.
 
 1. Place the script in the same folder as the `.sfc` and `.pcm` files
 2. Run script
+
+# NES HD Packs
+
+1. Use Mesen core
+2. Create `HdPacks/` folder in `RetroArch/system/`
+3. Rename HD Pack after the name of rom (Example: `Legend of Zelda, The (USA).zip` = `Legend of Zelda, The (USA)/`)
+4. Place HD Pack inside `RetroArch/system/HdPacks/` folder
+5. Enable HD packs within core options (RetroArch Quick Menu > Core Options > Enable HD Packs)
