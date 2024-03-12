@@ -46,6 +46,7 @@ Dragon Quest VIII - Journey of the Cursed King|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|Use OpenGL Video Backend
 Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
+Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
 Grandia III|🇺🇸|🟩|
