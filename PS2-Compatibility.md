@@ -70,6 +70,7 @@ Project Zero|🇪🇺|🟩|
 R - Racing Evolution|🇺🇸|🟩|
 Radiata Stories|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|
+Resident Evil 4|🇺🇸|🟩|
 Rogue Galaxy|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Rumble Roses|🇺🇸|🟩|
 Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
