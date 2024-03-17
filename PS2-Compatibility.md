@@ -37,7 +37,7 @@ Bleach - Blade Battlers|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant F
 Bleach - Blade Battlers 2|🇯🇵|🟥|Use OpenGL to prevent crashing. Constant FPS drops
 Blood Will Tell - Tezuka Osamu's Dororo|🇺🇸|🟩|
 Bully|🇺🇸|🟩|
-Burnout 3 - Takedown|🇺🇸|🟩|
+[Burnout 3 - Takedown](https://youtu.be/syqy7m-6WJU)|🇺🇸|🟩|
 Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Disney-Pixar Cars - Mater-National Championship|🇺🇸|🟩|
