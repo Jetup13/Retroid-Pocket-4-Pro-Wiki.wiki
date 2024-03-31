@@ -28,6 +28,8 @@ Game|Region|Playable|Fixes/Notes
 Ace Combat 04 - Shattered Skies|🇺🇸|🟦|More than playable but has a black plane
 Ace Combat Zero - The Belkan War|🇺🇸|🟩|Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Alone in the Dark|🇺🇸|🟩|System Settings > EE Cycle Rate > 130%
+Arcana Heart|🇺🇸|🟩|
+Armored Core 2|🇺🇸|🟩|
 Ar tonelico - Melody of Elemia|🇺🇸|🟩|
 ATV Offroad Fury|🇺🇸|🟩|
 ATV Offroad Fury 2|🇺🇸|🟥|
@@ -77,6 +79,7 @@ Samurai Warriors - Xtreme Legends|🇺🇸|🟩|
 Samurai Western|🇺🇸|🟩|
 Scarface - The World is Yours|🇺🇸|🟩|Use OpenGL Video Backend & keep resolution at 1x 
 Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
+Shadow the Hedgehog|🇺🇸|🟩|System Settings > EE Cycle Rate > 180%
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. The Soulless Army|🇺🇸|🟩|
 Shin Megami Tensei - Persona 3 FES|🇺🇸|🟩|
 Silent Hill 2|🇺🇸|🟩|
