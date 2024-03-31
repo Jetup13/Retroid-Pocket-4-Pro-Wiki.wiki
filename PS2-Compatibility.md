@@ -50,10 +50,12 @@ Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
+Grand Theft Auto III|🇺🇸|🟩|
 Grandia II|🇺🇸|🟩|
 Grandia III|🇺🇸|🟩|
 Gran Turismo 4|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic). [Note](https://github.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Wiki/PS2/Gran%20Turismo%204%20(USA).md)
 Ico|🇪🇺|🟩|
+Incredible Hulk, The - Ultimate Destruction|🇺🇸|🟩|
 Inuyasha - Feudal Combat|🇺🇸|🟩| 
 King of Fighters '94, The - Re-Bout (Special Genteiban)|🇯🇵|🟩|Use Software Video Backend
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|Use Software Video Backend
@@ -68,6 +70,7 @@ Naruto - Ultimate Ninja|🇺🇸|🟩|
 NBA Street Vol. 2|🇺🇸|🟩|Use OpenGL Video Backend
 [Need for Speed - Underground](https://youtu.be/s9SJ_ErxLT4)|🇺🇸|🟩|
 Need for Speed - Underground 2|🇺🇸|🟩|
+Oni|🇺🇸|🟧|FPS all over the place
 Project Zero|🇪🇺|🟩|
 R - Racing Evolution|🇺🇸|🟩|
 Radiata Stories|🇺🇸|🟩|
@@ -82,6 +85,7 @@ Shadow of the Colossus|🇺🇸|🟦|Use OpenGL Video Backend
 Shadow the Hedgehog|🇺🇸|🟩|System Settings > EE Cycle Rate > 180%
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. The Soulless Army|🇺🇸|🟩|
 Shin Megami Tensei - Persona 3 FES|🇺🇸|🟩|
+Shinobi|🇺🇸|🟩|
 Silent Hill 2|🇺🇸|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|
 Sonic Heroes|🇺🇸|🟩|
@@ -90,13 +94,16 @@ Soulcalibur II|🇺🇸|🟩|Use OpenGL Video Backend
 [Soulcalibur III](https://youtu.be/DYSm4VhqvFo)|🇺🇸|🟩|Use OpenGL Video Backend
 Spiderman 2|🇺🇸|🟩|
 SSX Tricky|🇺🇸|🟩|OpenGL Video Backend & Hardware Download Mode > Unsynchronized (Non-Deterministic)
+Star Wars - The Force Unleashed|🇺🇸|🟩|
 Suikoden III|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇺🇸|🟩|
+Tekken 5|🇺🇸|🟩|
 Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
 Tokyo Xtreme Racer 3|🇺🇸|🟩|
 Transformers|🇺🇸|🟥|Use OpenGL Video Backend. Unplayable speeds
+Transformers - The Game|🇺🇸|🟦|
 Warriors, The|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|Use OpenGL Video Backend
 X-Men Legends|🇺🇸|🟥|Crashes shortly past Mystiques appearance 
