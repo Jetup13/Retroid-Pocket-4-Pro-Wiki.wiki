@@ -45,9 +45,13 @@ Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Disney-Pixar Cars - Mater-National Championship|🇺🇸|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|Use OpenGL Video Backend
 Dragon Quest VIII - Journey of the Cursed King|🇺🇸|🟩|
+Dynasty Warriors - Gundam 2|🇺🇸|🟩|
+Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
+Evergrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|Use OpenGL Video Backend
 Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
+God Hand|🇺🇸|🟩|Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grand Theft Auto III|🇺🇸|🟩|
