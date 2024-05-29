@@ -51,6 +51,7 @@ Evergrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|Use OpenGL Video Backend
 Final Fantasy X - International|🇺🇸|🟩|
 Fullmetal Alchemist and the Broken Angel|🇯🇵|🟦|Slow FMV's but gameplay is fine
+Getaway, The|🇺🇸|🟧|EE Cycle Rate (60%), EE Cycle Skip (2), Blending Accuracy (High), OpenGL. Poor framerate during cutscenes
 God Hand|🇺🇸|🟩|Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - San Andreas|🇺🇸|🟩|
