@@ -46,6 +46,9 @@ Disney-Pixar Cars - Mater-National Championship|🇺🇸|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|Use OpenGL Video Backend
 Dragon Quest VIII - Journey of the Cursed King|🇺🇸|🟩|
 Dynasty Warriors - Gundam 2|🇺🇸|🟩|
+Dynasty Warriors 4|🇺🇸|🟩|
+Dynasty Warriors 4 - Xtreme Legends|🇺🇸|🟩|
+Dynasty Warriors 5 |🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 Evergrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|Use OpenGL Video Backend
