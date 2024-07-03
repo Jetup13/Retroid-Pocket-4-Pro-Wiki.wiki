@@ -778,6 +778,71 @@ _The M3U file will not work for anything but DuckStation._
 
 </details>
 
+### Setup 4
+
+<details>
+<summary>Setup 4: ES-DE M3U files</summary>
+<br>
+
+ES-DE can have [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files). This a a very convenient method to hide multidisc games and show only one entry.
+
+* The name of the folder will dictate the file that will be loaded. 
+
+Path/File|Note
+:------|:----
+`/roms/psx/Microwaved Banana (Japan).m3u/`|Folder Name
+`/roms/psx/Microwaved Banana (Japan).m3u/Microwaved Banana (Japan).m3u`|m3u file
+`/roms/psx/Microwaved Banana (Japan).m3u/Microwaved Banana (Japan) (Disc 1).chd`|
+`/roms/psx/Microwaved Banana (Japan).m3u/Microwaved Banana (Japan) (Disc 2).chd`|
+
+> M3U file contents
+```
+Microwaved Banana (Japan) (Disc 1).chd
+Microwaved Banana (Japan) (Disc 2).chd
+```
+</details>
+
+### Setup 5
+
+<details>
+<summary>Setup 5: M3U files for Dolphin</summary>
+<br>
+
+Some versions of Dolphin support M3U files. Official Dolphin dev build worked when tested
+
+* Paths must be hardcoded
+* M3U files should use Unix line endings
+* If using external folder such as the example Setup 2 or 3, the folder must be added to Dolphin
+
+Let's use `roms/gc/` as the example base folder while `roms/gcmulti/` as the example for multidisc folder
+
+Path/File|Note
+:------|:----
+`roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u`|
+`roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz`
+`roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz`
+
+For the M3U files content you need hardcoded paths with storage path:
+
+Storage|Path|Note
+:------|:---|:----
+Internal|`/storage/emulated/0/`|
+SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
+
+
+> Internal Storage example Metal Gear Solid - The Twin Snakes (USA).m3u
+```
+/storage/emulated/0/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
+/storage/emulated/0/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
+```
+
+> SD Card example Metal Gear Solid - The Twin Snakes (USA).m3u
+```
+/storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
+/storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
+```
+</details>
+
 # MSU-1 Files
 
 For MSU-1 to properly work:
