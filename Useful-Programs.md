@@ -25,7 +25,7 @@ Simply place your bin/cue, gdi, or iso files into the same folder as CHDMan and 
 for /r %%i in (*.cue, *.gdi) do chdman createcd -i "%%i" -o "%%~ni.chd"
 ```
 
-If for some reason you're getting a performance hit using chd try this instead:
+For PPSSPP you'll need to use the createdvd option:
 
 > ISO to CHD (createdvd)
 ```
