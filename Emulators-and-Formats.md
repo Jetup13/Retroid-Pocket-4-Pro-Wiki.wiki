@@ -868,7 +868,7 @@ Select button based on frontend being used
 <summary>Daijishou Moonlight Setup</summary>
 <br>
 
-1. Select "Create Daijshou Moonlight files"
+1. Select "Create Daijishou Moonlight files"
 2. Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device
 3. Import Moonlight.json platform within [Daijishou](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#adding-platforms-manually)
 4. Add moonlight folder path to Moonlight platform
