@@ -844,6 +844,74 @@ SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
 ```
 </details>
 
+# Moonlight Files
+
+### Moonlight File Generator script
+
+Needed|Info
+:-----|:----
+[Moonlight (Portable)](https://github.com/moonlight-stream/moonlight-qt/releases)|
+[Moonlight Android](https://play.google.com/store/apps/details?id=com.limelight)|
+[Moonlight File Generator Script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MoonlightFileGenerator.py)|Right Click > Download Link
+
+Steps|Tips
+:----|:----
+Download Moonlight Portable|
+Extract zip > launch Moonlight.exe > Link PC with device
+Install Moonlight on Android > Link PC
+Run MoonlightFileGenerator.py > Locate Moonlight.ini within Moonlight portable folder|*\Moonlight Game Streaming Project\Moonlight.ini
+Select button based on frontend being used
+
+### Daijishou Moonlight
+
+<details>
+<summary>Daijishou Moonlight Setup</summary>
+<br>
+
+1. Select "Create Daijshou Moonlight files"
+2. Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device
+3. Import Moonlight.json platform within [Daijishou](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#adding-platforms-manually)
+4. Add moonlight folder path to Moonlight platform
+
+</details>
+
+### ES-DE Moonlight
+
+<details>
+<summary>ES-DE Moonlight Setup</summary>
+<br>
+
+1. Select "Create ES-DE Moonlight files"
+2. Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device
+3. Add Moonlight to your `es_find_rules.xml` and `es_system.xml`
+
+> es_find_rules.xml
+
+```
+    <emulator name="Moonlight">
+        <rule type="androidpackage">
+            <entry>com.limelight/com.limelight.ShortcutTrampoline</entry>
+        </rule>
+    </emulator>
+```
+
+> es_system.xml
+
+```
+    <system>
+        <name>moonlight</name>
+        <fullname>Moonlight Game Streaming</fullname>
+        <path>%ROMPATH%/moonlight</path>
+        <extension>.moonlight</extension>
+        <command label="Moonlight">%EMULATOR_Moonlight% %EXTRA_UUID%=%INJECT%=Moonlight.uuid %EXTRA_AppId%=%INJECT%=%BASENAME%.moonlight</command>
+        <platform>moonlight</platform>
+        <theme>moonlight</theme>
+    </system>
+```
+
+</details>
+
+
 # MSU-1 Files
 
 For MSU-1 to properly work:
