@@ -466,6 +466,7 @@ Format|.32x, .7z, .bin, .md, .smd, .zip|
 Category|Information
 :-------|:----------
 Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Standalone Emulators|MD.emu
 Format|.chd, .bin/cue
 Required BIOS| bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
 
@@ -520,8 +521,8 @@ Required BIOS| naomi2.zip
 ## Sega Saturn
 Category|Information
 :-------|:----------
-Libretro Cores| Beetle Saturn, YabSanshiro, Yabause 
-Standalone Emulators| YabaSanshiro
+Libretro Cores| Beetle Saturn, YabaSanshiro, Yabause 
+Standalone Emulators| YabaSanshiro, YabaSanshiro 2, YabaSanshiro 2 Pro, Saturn.emu
 Format|.chd, .iso, .bin/.cue
 Required BIOS|_**Required for Beetle-Saturn:**_ sega_101.bin, mpr-17933.bin, mpr-18811-mx.ic1, mpr-19367-mx.ic1 _**Optional:**_ saturn_bios.bin
 
