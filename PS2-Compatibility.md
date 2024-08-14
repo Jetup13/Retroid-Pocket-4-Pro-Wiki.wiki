@@ -108,6 +108,7 @@ Taiko no Tatsujin - Waku Waku Anime Matsuri|🇺🇸|🟩|
 Tekken 5|🇺🇸|🟩|
 Tekken - Tag Tournament|🇺🇸|🟩|
 Timesplitters - Future Perfect|🇺🇸|🟩|
+Tokyo Xtreme Racer - Drift 2|🇺🇸|🟩|
 Tokyo Xtreme Racer - Zero|🇺🇸|🟩|
 Tokyo Xtreme Racer 3|🇺🇸|🟩|
 Transformers|🇺🇸|🟥|Use OpenGL Video Backend. Unplayable speeds
