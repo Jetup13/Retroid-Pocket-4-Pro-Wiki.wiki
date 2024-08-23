@@ -23,6 +23,15 @@ Libretro Cores| Caprice32
 Standalone Emulators| andcpc, CPCDroid, Droid-CPC
 Format|.cpc, .dsk, .zip, .7z|
 
+# Apple II
+Category|Information
+:-------|:----------
+Libretro Cores| MESS
+Standalone Emulators| Mame4Droid2024
+Forma|.cmd, .zip
+Require BIOS|apple2.zip, apple2p.zip, apple2e.zip, apple2ee.zip, apple2c.zip, apple2cp.zip, apple2gs.zip
+
+
 ## Arcade
 Category|Information
 :-------|:----------
@@ -844,6 +853,22 @@ SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
 /storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
 ```
 </details>
+
+# MESS
+
+### MESS File Generator script
+
+Needed|Info/Folder
+:-----|:----
+MESS|RetroArch Core
+MAME|RetroArch Core
+[MAME Hash files](https://github.com/mamedev/mame/tree/master/hash)|RetroArch/systems/mame/hash
+[MAMEHashConverter](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MAMEHashConverter.py)
+
+1. Download and place the hash xml files into a folder called hash
+2. Open MAMEHashCovrter.py > Select hash folder > Generate cmd > enter details > copy folder to device
+
+_Note that the generate cmd only works for certain xml files so far_
 
 # Moonlight Files
 
