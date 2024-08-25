@@ -23,7 +23,7 @@ Libretro Cores| Caprice32
 Standalone Emulators| andcpc, CPCDroid, Droid-CPC
 Format|.cpc, .dsk, .zip, .7z|
 
-# Apple II
+## Apple II
 Category|Information
 :-------|:----------
 Libretro Cores| MESS
@@ -971,3 +971,18 @@ EarthBound (USA)-*.pcm |Music file.
 3. Rename HD Pack after the name of rom (Example: `Legend of Zelda, The (USA).zip` = `Legend of Zelda, The (USA)/`)
 4. Place HD Pack inside `RetroArch/system/HdPacks/` folder
 5. Enable HD packs within core options (RetroArch Quick Menu > Core Options > Enable HD Packs)
+
+# ScummVM File Generator
+
+Download|
+:-------|
+[ScummVM File Generator](https://user.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummvmGen.py)|
+[ScummVM.dat](https://user.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummVM.dat)|
+[ScummVM Daily Builds](https://buildbot.scummvm.org/#/dailybuilds)|
+
+1. Start python script
+2. Select button for frontend
+3. Select Scummvm.dat
+4. Copy files to device
+5. Install ScummVM Daily build
+6. Add game to ScummVM as normal
