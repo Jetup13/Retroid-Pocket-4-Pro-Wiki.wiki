@@ -976,8 +976,8 @@ EarthBound (USA)-*.pcm |Music file.
 
 Download|
 :-------|
-[ScummVM File Generator](https://user.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummvmGen.py)|
-[ScummVM.dat](https://user.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummVM.dat)|
+[ScummVM File Generator](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummvmGen.py)|
+[ScummVM.dat](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummVM.dat)|
 [ScummVM Daily Builds](https://buildbot.scummvm.org/#/dailybuilds)|
 
 1. Start python script
