@@ -22,7 +22,7 @@ Simply place your bin/cue, gdi, or iso files into the same folder as CHDMan and 
 
 > CUE/GDI to CHD (createcd)
 ```
-for /r %%i in (*.cue, *.gdi) do chdman createcd -i "%%i" -o "%%~ni.chd"
+for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd"
 ```
 
 For PPSSPP you'll need to use the createdvd option:
@@ -30,6 +30,13 @@ For PPSSPP you'll need to use the createdvd option:
 > ISO to CHD (createdvd)
 ```
 for /r %%i in (*.iso) do chdman createdvd -i "%%i" -o "%%~ni.chd"
+```
+
+AetherSX2/NetherSX2 supports both creatcd and creatdvd options. For createdvd you need to enable the zlib compression
+
+> ISO to CHD (createdvd w/zlib compression)
+```
+for /r %%i in (*.iso) do chdman createdvd -c zlib -i "%%i" -o "%%~ni.chd"
 ```
 
 # CSO converter
