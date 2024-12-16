@@ -33,6 +33,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Honkai - Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|L2/R2 Mode > Analog
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩🟪|🟩|
+[Infinity Niki](https://play.google.com/store/apps/details?id=com.infoldgames.infinitynikkien)|🟦🟪|🟩|`Settings > Controls > Controller`
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Madden NFL 24 Mobile Football](https://play.google.com/store/apps/details?id=com.ea.gp.maddennfl21mobile)|🟩|🟩|
 [Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
