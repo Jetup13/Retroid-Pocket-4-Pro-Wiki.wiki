@@ -7,7 +7,7 @@ This is just simply a list of systems, emulators available, rom formats, and bio
 * This doesn't take into account if the emulator works on the Retroid Pocket 4 Pro
 * Some BIOS are optional 
 * Some BIOS for RetroArch need to be in folders
-* RetroArch BIOS need to be place in the `RetroArch\system` folder
+* RetroArch BIOS need to be place in the `RetroArch\system\` folder
 
 ## 3DO Interactive Multiplayer
 Category|Information
@@ -28,23 +28,23 @@ Category|Information
 :-------|:----------
 Libretro Cores| MESS
 Standalone Emulators| Mame4Droid2024
-Forma|.cmd, .zip
+Format|.cmd, .zip
 Require BIOS|apple2.zip, apple2p.zip, apple2e.zip, apple2ee.zip, apple2c.zip, apple2cp.zip, apple2gs.zip
-
 
 ## Arcade
 Category|Information
 :-------|:----------
 Libretro Cores| Final Burn Neo, Final Burn Alpha, Flycast, MAME-current, MAME 2000, MAME 2003 Midway, MAME 2003, MAME 2010
+Standalone|MAME4droid, MAME4droid 2024
 Format|.zip, .7z
 BIOS Folder Name (Final Burn)|`RetroArch\system\fbneo\`, `RetroArch\system\fbneo\cheats\`, `RetroArch\system\fbneo\samples\`
-BIOS Folder Name (MAME)|`RetroArch\system\mame2003-plus\samples\`
+BIOS Folder Name (MAME)|`RetroArch\system\mame\bios\`, `RetroArch\system\mame2003-plus\samples\`
 Required BIOS|bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fdsbios.zip, isgsm.zip, midssio.zip, msx.zip, namcoc69.zip, namcoc70.zip, namcoc75.zip, neocdz.zip, neogeo.zip, ngp.zip, nmk004.zip, pgm.zip, skns.zip, spec128.zip, spec128k.zip, spec48k.zip, spectrum.zip, ym2608.zip
 
 ## Arduboy
 Category|Information
 :-------|:----------
-Libretro Cores| arduous
+Libretro Cores| arduous, ardens
 Format|.hex|
 
 ## Atari 2600
@@ -71,12 +71,14 @@ Required BIOS| 7800 BIOS (U).rom
 Category|Information
 :-------|:----------
 Libretro Cores| Virtual Jaguar
+Standalone| IrataJaguar, MAME4droid 2024
 Format|.j64, .jag, .rom, .abs, .cof, .bin, .prg|
 
 ## Atari Lynx
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle Lynx, Handy
+Standalone| Lynx.emu
 Format|.7z, .lnx, .zip
 Required BIOS| lynxboot.img
 
@@ -115,6 +117,7 @@ Format|.ch8, .sc8, .xo8|
 Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, Gearcoleco
+Standalone| MSX.emu, ColEm
 Format|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z
 BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -206,6 +209,7 @@ Required BIOS| sl31253.bin, sl31254.bin, sl90025.bin
 Category|Information
 :-------|:----------
 Libretro Cores| FCEUmm, Mesen, Nestopia UE
+Standalone| NES.emu, iNES, Nesoid
 Format|.fds, .zip, .7z
 Required BIOS| disksys.rom
 
@@ -213,18 +217,21 @@ Required BIOS| disksys.rom
 Category|Information
 :-------|:----------
 Libretro Cores| VecX
+Standalone| MAME4droid 2024
 Format|.vec, .zip, .7z
 
 ## Handheld Electronic
 Category|Information
 :-------|:----------
-Libretro Cores| GW
-Format|.mgw|
+Libretro Cores| GW, MESS
+Standalone| MAME4droid 2024
+Format|.mgw, .zip, .7z
 
 ## Java ME
 Category|Information
 :-------|:----------
 Libretro Cores| SquirrelJME
+Standalone| J2ME Loader, JL-Mod
 Format|.jar, .sqc, .jam, .jad, .kjx
 Required BIOS| squirreljme.sqc
 
@@ -251,6 +258,7 @@ Required BIOS| MacII.ROM
 Category|Information
 :-------|:----------
 Libretro Cores| O2EM
+Standalone| MAME4droid 2024
 Format|.bin
 Required BIOS| o2rom.bin, c52.bin, g7400.bin, jopac.bin
 
@@ -258,6 +266,7 @@ Required BIOS| o2rom.bin, c52.bin, g7400.bin, jopac.bin
 Category|Information
 :-------|:----------
 Libretro Cores| FreeIntv
+Standalone| MAME4droid 2024
 Format|.bin, .int, .zip, .7z
 Required BIOS| exec.bin, grom.bin
 
@@ -265,12 +274,14 @@ Required BIOS| exec.bin, grom.bin
 Category|Information
 :-------|:----------
 Libretro Cores| SameDuck
+Standalone| MAME4droid 2024
 Format|.bin, .zip, .7z|
 
 ## MSX
 Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, fMSX
+Standalone| MSX.emu
 Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
 BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -279,6 +290,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, fMSX
+Standalone| fMSX, MSX.emu
 Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
 BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -287,7 +299,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle PCE Fast, Beetle SuperGrafx, PceEmu
-Format|.pce, .chd, .zip, .7z|
+Format|.pce, .zip, .7z|
 
 ## NEC PC Engine CD
 Category|Information
@@ -322,7 +334,7 @@ Required BIOS| pcfx.rom
 ## Nintendo 3DS
 Category|Information
 :-------|:----------
-|Standalone Emulators| Citra, Citra Enhanced, Citra MMJ
+Standalone Emulators| Citra, Citra Enhanced, Citra MMJ, Lemonade, Lime3DS, Mandarine, Panda3DS, Azahar
 Format|.3ds, .3dsx|
 
 ## Nintendo 64
@@ -336,15 +348,15 @@ Format|.z64, .n64, .v64, .zip|
 Category|Information
 :-------|:----------
 Libretro Cores| DeSmuME, DeSmuME 2015, melonDS, melondDS DS
-Standalone Emulators| Drastic, DeeS, melonDS, noods
+Standalone Emulators| Drastic, DeeS, melonDS, melonDS-Nightly, noods
 Format|.nds, .zip
 Required BIOS|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
 
 ## Nintendo DSi
 Category|Information
 :-------|:----------
-Libretro Cores| melonDS 
-Standalone Emulators| melonDS
+Libretro Cores| melonDS, melondDS DS
+Standalone Emulators| melonDS, melonDS-Nightly
 Format|.dsi, .nds, .zip
 Required BIOS|bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_bios9.bin, dsi_firmware.bin, dsi_nand.bin|
 
@@ -352,13 +364,14 @@ Required BIOS|bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_b
 Category|Information
 :-------|:----------
 Libretro Cores| FCEUmm, Messen, Nestopia UE, QuickNES
+Standalone| NES.emu, iNES, Nesoid
 Format|.nes, .zip, .7z|
 
 ## Nintendo GameBoy Advance
 Category|Information
 :-------|:----------
 Libretro Cores| gpSP, mGBA, VBA Next, VBA-M 
-Standalone Emulators| Pizza Boy GBA, MyBoy!
+Standalone Emulators| Pizza Boy A Basic, Pizza Boy A Pro, GBA.emu, MyBoy, SkyEmu
 Format|.gba, .zip, .7z
 Optional BIOS| gba_bios.bin
 
@@ -366,6 +379,7 @@ Optional BIOS| gba_bios.bin
 Category|Information
 :-------|:----------
 Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
+Standalone Emulators|Pizza Boy C Basic, Pizza Boy C Pro, GBC.emu, My OldBoy!, SkyEmu
 Format|.gb, .gbc, .dmg, .zip, .7z
 Optional BIOS| gb_bios.bin, sgb_bios.bin
 
@@ -373,6 +387,7 @@ Optional BIOS| gb_bios.bin, sgb_bios.bin
 Category|Information
 :-------|:----------
 Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
+Standalone Emulators|Pizza Boy C Basic, Pizza Boy C Pro, GBC.emu, My OldBoy!, SkyEmu
 Format|.gbc, .gb, .dmg, .zip, .7z
 Optional BIOS| gbc_bios.bin, sgb_bios.bin
 
@@ -389,17 +404,33 @@ Libretro Cores| PokeMini
 Format|.min, .zip
 Optional BIOS| bios.min
 
+## Nintendo Satellaview
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Supafraust, bsnes, bsnes-jg, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
+Standalone Emulators| Snes9x EX+
+Format|.bs, .bsx, .smc, .sfc, .zip, .7z
+Required BIOS|BS-X.bin
+
 ## Nintendo SNES
 Category|Information
 :-------|:----------
-Libretro Cores| Beetle Supafraust, bsnes, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
+Libretro Cores| Beetle Supafraust, bsnes, bsnes-jg, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
 Standalone Emulators| Snes9x EX+, SuperRetro16, SNESDroid, MultiSneS16, EmuSNES XL
-Format|.smc, .sfc, .zip, .7z|
+Format|.smc, .sfc, .zip, .7z
+
+## Nintendo Switch
+Category|Information
+:-------|:----------
+Standalone Emulators| Yuzu, Sudachi, Suyu, Strato, Skyline, Citron
+Format|.nro, .nso, .nca, .xci, .nsp
+Required BIOS|prod.keys, title.keys
 
 ## Nintendo Virtual Boy
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle VB
+Standalone| Virtual Virtual Boy
 Format|.vb, .vboy, .zip, .7z|
 
 ## Nintendo Wii
@@ -407,6 +438,12 @@ Category|Information
 :-------|:----------
 Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR, Dolphin MMJR2, Dolphin MMJR3
 Format|.iso, .rvz, .nkit|
+
+## Nintendo WiiU
+Category|Information
+:-------|:----------
+Standalone Emulators|Cemu
+Format|.rpx, .wua, .wux
 
 ## Oberon RISC Emulator
 Category|Information
@@ -417,7 +454,7 @@ Format|.dsk|
 ## Palm OS
 Category|Information
 :-------|:----------
-Libretro Cores| Mu
+Libretro Cores| Mu, O2EM
 Format|.prc, .pqa, .img, .pdb
 Required BIOS| palmos41-en-m515.rom
 
@@ -425,6 +462,7 @@ Required BIOS| palmos41-en-m515.rom
 Category|Information
 :-------|:----------
 Libretro Cores| SAME CDi
+Standalone|MAME4droid 2024
 Format|.chd, .iso
 BIOS Folder Name|`RetroArch\system\same_cdi\bios\`
 Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
@@ -433,7 +471,7 @@ Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
 Category|Information
 :-------|:----------
 Libretro Cores|  Retro8, Fake-08
-Standalone Emulators| P8 Player
+Standalone Emulators| P8 Player, Infinity
 Format|.png, .p8
 
 ## RPG Maker 2000/2003
@@ -491,7 +529,8 @@ Required BIOS|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
 ## Sega Game Gear
 Category|Information
 :-------|:----------
-Libretro Cores| Gearsystem, Genesis Plus GX
+Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX-Wide, Gearsystem, SMS Plus GX, PicoDrive
+Standalone| Pizza Boy SC, MasterGear
 Format|.gg, .bin, .zip, .7z
 Optional BIOS| bios.gg
 
@@ -499,13 +538,16 @@ Optional BIOS| bios.gg
 Category|Information
 :-------|:----------
 Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Standalone Emulators| Pizza Boy SC, MD.Emu
 Format|.md, .68k, .mdx, .sgd, .smd, .gen, .bin, .zip, .7z
+ES-DE Fodler (Japan)|megadrivejp
 Optional BIOS| bios_MD.bin
 
 ## Sega Master System
 Category|Information
 :-------|:----------
 Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Standalone Emulators| Pizza Boy SC, MasterGear, MD.emu
 Format|.7z, .bin, .sms, .zip
 Optional BIOS| bios_E.sms, bios_U.sms, bios_J.sms
 
@@ -547,7 +589,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| VeMUlator
-Format|.vms, .bin|
+Format|.vms, .bin
 
 ## Sharp X1
 Category|Information
@@ -569,7 +611,7 @@ Required BIOS| iplrom.dat, cgrom.dat, iplrom30.dat, iplromco.dat, iplromxv.dat
 Category|Information
 :-------|:----------
 Libretro Cores| EightyOne
-Format|.p, .tzx, .zip|
+Format|.p, .tzx, .zip
 
 ## Sinclair ZX Spectrum
 Category|Information
@@ -624,8 +666,15 @@ Required BIOS| Any 4MB PS2 bios in .bin format
 Category|Information
 :-------|:----------
 Libretro Cores| PPSSPP 
-Standalone Emulators| PPSSPP, PPSSPP-Gold
+Standalone Emulators| PPSSPP, PPSSPP-Gold, PPSSPP-Legacy
 Format|.iso, .cso, .pbp, .chd|
+
+## Sony PlayStation Vita
+Category|Information
+:-------|:----------
+Standalone Emulators| Vita3K, Vita3K-ZX
+Format|.pkg, .zip, .vpk
+Required BIOS|PSVUPDAT.PUP, PSP2UPDAT.PUP
 
 ## Thomson MO/TO
 Category|Information
@@ -675,8 +724,9 @@ Required BIOS| ecwolf.pk3
 ### M3U File Generator python script
 
 * [M3U File Generator python script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/M3UGenerator.pyw) (Right-Click > Download)
+* [M3U File Generator simple HTML version](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/M3UGenerator.html) (Right-Click > Download)
 
-1. Place script inside folder you want to generate m3u
+1. Place python script inside folder you want to generate m3u
 2. Select one of the options
 3. Click `Submit`
 
@@ -795,7 +845,7 @@ _The M3U file will not work for anything but DuckStation._
 <summary>Setup 4: ES-DE M3U files</summary>
 <br>
 
-ES-DE can have [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files). This a a very convenient method to hide multidisc games and show only one entry.
+ES-DE can have [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files). This a very convenient method to hide multidisc games and show only one entry.
 
 * The name of the folder will dictate the file that will be loaded. 
 
@@ -823,7 +873,7 @@ Some versions of Dolphin support M3U files. Official Dolphin dev build worked wh
 
 * Paths must be hardcoded
 * M3U files should use Unix line endings
-* If using external folder such as the example Setup 2 or 3, the folder must be added to Dolphin
+* If using external folder such as the example Setup 2 or 3 then the folder must be added to Dolphin
 
 Let's use `roms/gc/` as the example base folder while `roms/gcmulti/` as the example for multidisc folder
 
@@ -840,7 +890,6 @@ Storage|Path|Note
 Internal|`/storage/emulated/0/`|
 SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
 
-
 > Internal Storage example Metal Gear Solid - The Twin Snakes (USA).m3u
 ```
 /storage/emulated/0/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
@@ -851,6 +900,21 @@ SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
 ```
 /storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
 /storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
+```
+
+* If you want to use ES-DE's [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files) the m3u file must contain the folder path w/subfolder
+* Example for GameCube with ES-DE directories interpreted as files:
+
+> ES-DE Internal Storage example Metal Gear Solid - The Twin Snakes (USA).m3u
+```
+/storage/emulated/0/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
+/storage/emulated/0/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
+```
+
+> ES-DE SD Card example Metal Gear Solid - The Twin Snakes (USA).m3u
+```
+/storage/3731-3730/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
+/storage/3731-3730/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
 ```
 </details>
 
@@ -872,7 +936,60 @@ _Note that the generate cmd only works for certain xml files so far_
 
 # Moonlight Files
 
-### Moonlight File Generator script
+### Artemis
+
+* Artemis is an actively developed Adnroid Moonlight port. It includes user friendly frontend features
+
+App|
+:---
+[Artemis Android](https://github.com/ClassicOldSong/moonlight-android/releases)|
+[Apollo server](https://github.com/ClassicOldSong/Apollo)|
+
+<details>
+<summary>Daijishou Artemis Setup</summary>
+<br>
+
+[Daijishou Wiki](https://github.com/TapiocaFox/Daijishou/wiki/Players-and-File-Extensions#moonlight-game-streaming)
+
+</details>
+
+<details>
+<summary>ES-DE Artemis Setup</summary>
+<br>
+
+* Artemis is not officially added to ES-DE yet so you'll need to manually create an entry
+* Create `es_find_rules.xml` and `es_systems.xml` files ([ES-DE Wiki](https://gitlab.com/es-de/emulationstation-de/-/blob/master/INSTALL.md#es_systemsxml))
+* .art files can be generated from the Artemis app (Long press game/application > Export Launcher File) and localhost page
+
+> es_find_rules.xml
+
+```
+    <emulator name="Artemis">
+        <rule type="androidpackage">
+			<entry>com.limelight.noir/com.limelight.ShortcutTrampoline</entry>
+        </rule>
+    </emulator>
+```
+
+> es_system.xml
+
+```
+    <system>
+        <name>moonlight</name>
+        <fullname>Moonlight Game Streaming</fullname>
+        <path>%ROMPATH%/moonlight</path>
+        <extension>.art</extension>
+		<command label="Artemis">%EMULATOR_Artemis% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%</command>
+        <platform>moonlight</platform>
+        <theme>moonlight</theme>
+    </system>
+```
+
+</details>
+
+### Moonlight File Generator script (Old)
+
+* Please use Artemis instead as its activily developed and user friendly
 
 Needed|Info
 :-----|:----
@@ -888,7 +1005,7 @@ Install Moonlight on Android > Link PC
 Run MoonlightFileGenerator.py > Locate Moonlight.ini within Moonlight portable folder|*\Moonlight Game Streaming Project\Moonlight.ini
 Select button based on frontend being used
 
-### Daijishou Moonlight
+### Daijishou Moonlight (Old)
 
 <details>
 <summary>Daijishou Moonlight Setup</summary>
@@ -901,7 +1018,7 @@ Select button based on frontend being used
 
 </details>
 
-### ES-DE Moonlight
+### ES-DE Moonlight (Old)
 
 <details>
 <summary>ES-DE Moonlight Setup</summary>
@@ -909,7 +1026,7 @@ Select button based on frontend being used
 
 1. Select "Create ES-DE Moonlight files"
 2. Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device
-3. Add Moonlight to your `es_find_rules.xml` and `es_system.xml`
+3. Add Moonlight to your `es_find_rules.xml` and `es_systems.xml`
 
 > es_find_rules.xml
 
@@ -972,17 +1089,58 @@ EarthBound (USA)-*.pcm |Music file.
 4. Place HD Pack inside `RetroArch/system/HdPacks/` folder
 5. Enable HD packs within core options (RetroArch Quick Menu > Core Options > Enable HD Packs)
 
-# ScummVM File Generator
+# ScummVM Frontend Support
 
 Download|
 :-------|
-[ScummVM File Generator](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummvmGen.py)|
-[ScummVM.dat](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummVM.dat)|
-[ScummVM Daily Builds](https://buildbot.scummvm.org/#/dailybuilds)|
+[ScummVM Daijishou .dpt Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/scummvmdpt.zip)
+[ScummVM ES-DE/RetroArch .scummvm Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Files/scummvmraesde.zip)
 
-1. Start python script
-2. Select button for frontend
-3. Select Scummvm.dat
-4. Copy files to device
-5. Install ScummVM Daily build
-6. Add game to ScummVM as normal
+1. Add the game as you normally would through ScummVM: `> ScummVM > Add Game > Select folder with ScummVM games > Go through prompts`
+2. Download one of the following zips according to your preferred frontend
+3. Each file inside the zip contains a games id (& language if used). Match it with your added games id on ScummVM
+4. If you don't know the games id: `> ScummVM > Highlight game > Game Options > ID field`
+
+Example Game|id
+:------|:------|
+Sam & Max Hit the Road (CD) (DOS)|samnmax-cd
+
+* Sam & Max Hit the Road (CD) (DOS).scummvm (ES-DE/RetroArch)
+
+```
+samnmax-cd
+```
+
+* Sam & Max Hit the Road (CD) (DOS).dpt (Daijishou)
+
+```
+# Daijishou Player Template
+[scummvm_id] samnmax-cd
+...
+```
+
+# Vita3k Frontend Support
+
+Progenerated Launcher File Downloads|
+:-------|
+[Daijishou .dpt Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/vitadpt.zip)
+[ES-DE .psvita Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/psvitaesde.zip)
+
+Daijishou Example:
+
+> 7'scarlet (USA) (Card).dpt
+
+```
+# Daijishou Player Template
+[vita_game_id] PCSE01168
+...
+```
+
+ES-DE Example:
+
+> 7'scarlet (USA) (Card).psvita
+
+```
+PCSE01168
+```
+
